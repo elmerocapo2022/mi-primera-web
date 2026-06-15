@@ -3,15 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Primera Página Web</title>
-    <style>
-        body { font-family: Arial, sans-serif; text-align: center; background-color: #f0f4f8; padding: 50px; }
-        h1 { color: #007bff; }
-        p { font-size: 18px; color: #333; }
-    </style>
+    <title>Café Aroma & Esencia | Experiencia Gourmet</title>
 </head>
-<body>
-    <h1>¡Hola Pedrito Valverde Chacon!</h1>
-    <p>Esta es la primera creación de los estudiantes corriendo en Render miami Florida.</p>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fcf9f5; color: #3e2723; line-height: 1.6;">
+
+    <header style="background-color: #2b1d16; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.2); position: sticky; top: 0; z-index: 1000;">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <span style="font-size: 28px;">☕</span>
+            <h1 style="color: #d7ccc8; margin: 0; font-size: 24px; letter-spacing: 2px; font-family: Georgia, serif;">AROMA & ESENCIA</h1>
+        </div>
+        <nav style="display: flex; gap: 25px;">
+            <a href="#inicio" style="color: #f5f5f5; text-decoration: none; font-size: 16px; font-weight: 500; transition: 0.3s;">Inicio</a>
+            <a href="#historia" style="color: #f5f5f5; text-decoration: none; font-size: 16px; font-weight: 500;">Nuestra Historia</a>
+            <a href="#menu" style="color: #f5f5f5; text-decoration: none; font-size: 16px; font-weight: 500;">Menú</a>
+            <a href="#beneficios" style="color: #f5f5f5; text-decoration: none; font-size: 16px; font-weight: 500;">Beneficios</a>
+            <a href="#contacto" style="color: #d7ccc8; text-decoration: none; font-size: 16px; font-weight: bold; border: 1px solid #d7ccc8; padding: 5px 15px; border-radius: 20px;">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" style="background: linear-gradient(rgba(43, 29, 22, 0.85), rgba(43, 29, 22, 0.85)), url('https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=1920') center/cover no-repeat; padding: 150px 20px; text-align: center; color: #fff;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <span style="font-size: 14px; text-transform: uppercase; letter-spacing: 4px; color: #d7ccc8; font-weight: bold;">El arte de la torrefacción</span>
+            <h2 style="font-size: 52px; margin: 20px 0; font-family: Georgia, serif; font-weight: normal; line-height: 1.2;">Despierta tus sentidos con el mejor café artesanal</h2>
+            <p style="font-size: 18px; color: #f5f5f5; margin-bottom: 40px; font-weight: 300;">Granos seleccionados a mano de las fincas más exclusivas del mundo, tostados a la perfección para ofrecerte una taza inolvidable.</p>
+            <a href="#menu" style="background-color: #8d6e63; color: white; padding: 15px 35px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); text-transform: uppercase; letter-spacing: 1px;">Explorar Menú</a>
+        </div>
+    </section>
+
+    <section id="historia" style="padding: 100px 50px; max-width: 1200px; margin: 0 auto;">
+        <div style="display: flex; flex-wrap: wrap; gap: 50px; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600" alt="Barista preparando café" style="width: 100%; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <hr style="width: 60px; border: 2px solid #8d6e63; margin-left: 0; margin-bottom: 20px;">
+                <h2 style="font-family: Georgia, serif; font-size: 36px; margin: 0 0 20px 0; color: #4e342e;">Desde la Finca hasta tu Taza</h2>
+                <p style="font-size: 16px; color: #5d4037; text-align: justify; margin-bottom: 20px;">
+                    En <strong>Aroma & Esencia</strong>, creemos que el café es más que una bebida matutina; es un ritual, una pasión y un arte. Fundada en el corazón de la ciudad, nuestra cafetería se dedica a rescatar los sabores auténticos del café de especialidad.
+                </p>
+                <p style="font-size: 16px; color: #5d4037; text-align: justify;">
+                    Trabajamos directamente con agricultores locales bajo prácticas de comercio justo, asegurando que cada grano respete el medio ambiente y recompense de forma equitativa a quienes lo cultivan con tanto esmero.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" style="background-color: #f5f0eb; padding: 100px 50px;">
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <hr style="width: 60px; border: 2px solid #8d6e63; margin: 0 auto 20px auto;">
+            <h2 style="font-family: Georgia, serif; font-size: 38px; margin: 0 0 10px 0; color: #4e342e;">Nuestras Especialidades</h2>
+            <p style="color: #7d6608; font-style: italic; margin-bottom: 60px; font-size: 16px;">Hechas con amor por baristas certificados</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                
+                <div style="background-color: #fff; padding: 30px 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; text-align: center;">
+                    <span style="font-size: 40px;">☕</span>
+                    <h3 style="font-size: 22px; margin: 15px 0 10px 0; color: #3e2723;">Espresso Tradicional</h3>
+                    <p style="color: #7c5a43; font-size: 14px; margin-bottom: 20px;">Una carga intensa y pura de nuestro blend de la casa, con crema dorada y densa.</p>
+                    <span style="font-size: 18px; font-weight: bold; color: #8d6e63;">$2.50</span>
+                </div>
+
+                <div style="background-color: #fff; padding: 30px 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; text-align: center;">
+                    <span style="font-size: 40px;">🥛</span>
+                    <h3 style="font-size: 22px; margin: 15px 0 10px 0; color: #3e2723;">Café Latte</h3>
+                    <p style="color: #7c5a43; font-size: 14px; margin-bottom: 20px;">Espresso balanceado con leche vaporizada sedosa y una ligera capa de espuma.</p>
+                    <span style="font-size: 18px; font-weight: bold; color: #8d6e63;">$3.75</span>
+                </div>
+
+                <div style="background-color: #fff; padding: 30px 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; text-align: center;">
+                    <span style="font-size: 40px;">🍫</span>
+                    <h3 style="font-size: 22px; margin: 15px 0 10px 0; color: #3e2723;">Moka Supremo</h3>
+                    <p style="color: #7c5a43; font-size: 14px; margin-bottom: 20px;">Perfecta fusión de espresso, cacao orgánico fundido, leche y crema batida.</p>
+                    <span style="font-size: 18px; font-weight: bold; color: #8d6e63;">$4.25</span>
+                </div>
+
+                <div style="background-color: #fff; padding: 30px 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; text-align: center;">
+                    <span style="font-size: 40px;">🧊</span>
+                    <h3 style="font-size: 22px; margin: 15px 0 10px 0; color: #3e2723;">Cold Brew Nitro</h3>
+                    <p style="color: #7c5a43; font-size: 14px; margin-bottom: 20px;">Café extraído en frío durante 18 horas, infundido con nitrógeno para una textura cremosa.</p>
+                    <span style="font-size: 18px; font-weight: bold; color: #8d6e63;">$4.50</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" style="padding: 100px 50px; max-width: 1200px; margin: 0 auto; text-align: center;">
+        <hr style="width: 60px; border: 2px solid #8d6e63; margin: 0 auto 20px auto;">
+        <h2 style="font-family: Georgia, serif; font-size: 36px; margin: 0 0 50px 0; color: #4e342e;">¿Por qué elegirnos?</h2>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center;">
+            
+            <div style="flex: 1; min-width: 250px; max-width: 350px;">
+                <div style="background-color: #efebe9; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto;">
+                    <span style="font-size: 28px;">🌱</span>
+                </div>
+                <h4 style="font-size: 20px; margin: 0 0 10px 0; color: #3e2723;">100% Orgánico</h4>
+                <p style="color: #5d4037; font-size: 15px; margin: 0;">Cultivado sin pesticidas ni aditivos químicos, protegiendo tu salud y el planeta.</p>
+            </div>
+
+            <div style="flex: 1; min-width: 250px; max-width: 350px;">
+                <div style="background-color: #efebe9; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto;">
+                    <span style="font-size: 28px;">🔥</span>
+                </div>
+                <h4 style="font-size: 20px; margin: 0 0 10px 0; color: #3e2723;">Tueste Local Diario</h4>
+                <p style="color: #5d4037; font-size: 15px; margin: 0;">Tostamos en pequeños lotes cada mañana para garantizar la máxima frescura y aroma.</p>
+            </div>
+
+            <div style="flex: 1; min-width: 250px; max-width: 350px;">
+                <div style="background-color: #efebe9; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto;">
+                    <span style="font-size: 28px;">🤝</span>
+                </div>
+                <h4 style="font-size: 20px; margin: 0 0 10px 0; color: #3e2723;">Comercio Justo</h4>
+                <p style="color: #5d4037; font-size: 15px; margin: 0;">Apoyamos de manera directa el desarrollo social y económico de las familias caficultoras.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" style="background-color: #2b1d16; color: #fff; padding: 100px 50px;">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+            <hr style="width: 60px; border: 2px solid #d7ccc8; margin: 0 auto 20px auto;">
+            <h2 style="font-family: Georgia, serif; font-size: 36px; margin: 0 0 10px 0; color: #d7ccc8;">¿Deseas reservar o hacer un pedido?</h2>
+            <p style="color: #b0bec5; margin-bottom: 40px;">Escríbenos y nos pondremos en contacto contigo lo antes posible.</p>
+            
+            <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 20px; text-align: left;">
+                <div>
+                    <label for="nombre" style="display: block; font-size: 14px; margin-bottom: 8px; color: #d7ccc8; letter-spacing: 1px;">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required style="width: 100%; padding: 12px; border: 1px solid #5d4037; border-radius: 6px; background-color: #3e2723; color: #fff; box-sizing: border-width;">
+                </div>
+                
+                <div>
+                    <label for="correo" style="display: block; font-size: 14px; margin-bottom: 8px; color: #d7ccc8; letter-spacing: 1px;">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="juan@ejemplo.com" required style="width: 100%; padding: 12px; border: 1px solid #5d4037; border-radius: 6px; background-color: #3e2723; color: #fff; box-sizing: border-width;">
+                </div>
+
+                <div>
+                    <label for="mensaje" style="display: block; font-size: 14px; margin-bottom: 8px; color: #d7ccc8; letter-spacing: 1px;">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿En qué te podemos ayudar?" required style="width: 100%; padding: 12px; border: 1px solid #5d4037; border-radius: 6px; background-color: #3e2723; color: #fff; font-family: inherit; box-sizing: border-width; resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit" style="background-color: #d7ccc8; color: #2b1d16; border: none; padding: 15px; font-size: 16px; font-weight: bold; border-radius: 6px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; margin-top: 10px;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="background-color: #1c120c; color: #8d6e63; text-align: center; padding: 40px 20px; font-size: 14px;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; border-bottom: 1px solid #2b1d16; padding-bottom: 20px; margin-bottom: 20px;">
+            <p style="margin: 0; color: #b0bec5;">📍 Av. de la Esencia 456, Ciudad Gourmet</p>
+            <p style="margin: 0; color: #b0bec5;">📞 +1 234 567 890</p>
+            <p style="margin: 0; color: #b0bec5;">🕒 Lun - Sáb: 7:00 AM - 9:00 PM</p>
+        </div>
+        <p style="margin: 0; color: #757575;">&copy; 2026 Café Aroma & Esencia. Todos los derechos reservados.</p>
+    </footer>
+
 </body>
 </html>
